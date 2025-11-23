@@ -141,3 +141,7 @@ target_link_libraries(mono_inertial_gopro_localize ${PROJECT_NAME})
 add_executable(gopro_slam
 Examples/Monocular-Inertial/gopro_slam.cc)
 target_link_libraries(gopro_slam ${PROJECT_NAME})
+
+add_executable(realsense_slam
+Examples/Monocular-Inertial/realsense_slam.cc)
+target_link_libraries(realsense_slam ${PROJECT_NAME})
